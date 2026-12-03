@@ -1,0 +1,20 @@
+{
+  "name": "agent-board",
+  "version": "1.0.0",
+  "description": "A local AI agent board: Claude, Codex, Gemini and Grok answer and debate, built on Vercel Board",
+  "main": "runner.mjs",
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File start-board.ps1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/board": "^0.52.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

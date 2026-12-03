@@ -1,0 +1,9 @@
+# Board data: threads, logs, cursor (private)
+.board/
+# Files you attach for the agents (private)
+attachments/*
+!attachments/.gitkeep
+node_modules/
+# Your own settings (name, Node path, models)
+config.local.ps1
+.env
